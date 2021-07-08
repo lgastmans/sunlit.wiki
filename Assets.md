@@ -2,8 +2,11 @@ Assets have been moved from public/ to resources/ and uses webpack for compiling
 
 css
 > app.css -> contains sunlit specific style
+
 > hyper.css -> contains hyper theme code
+
 > icons.css
+
 > vendor -> contains default styling for 3rd party plugins such as datatables, calendar,...
 
 fonts
