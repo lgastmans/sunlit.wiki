@@ -23,3 +23,10 @@ js
 > pages -> contains page specific script
 
 > vendor -> contains code files of smaller plugin such as datatables, quill,...
+
+
+When making changes to the css or js, you'll need to run
+`npm run dev` as a one time thing
+
+If you're working on files and need them to be compiled every time you save you'll need to run
+`mix watch`
