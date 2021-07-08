@@ -1,0 +1,17 @@
+Assets have been moved from public/ to resources/ and uses webpack for compiling.
+
+css
+> app.css -> contains sunlit specific style
+> hyper.css -> contains hyper theme code
+> icons.css
+> vendor -> contains default styling for 3rd party plugins such as datatables, calendar,...
+
+fonts
+
+js
+> app.js -> contains sunlit specific js
+> bootstrap.js -> unused
+> hyper.js -> contains hyper js code
+> vendor.js -> concatenated script of big plugins such as jquery, moment,... 
+> pages -> contains page specific script
+> vendor -> contains code files of smaller plugin such as datatables, quill,...
