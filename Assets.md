@@ -1,9 +1,9 @@
 Assets have been moved from public/ to resources/ and uses webpack for compiling.
 
 css
-> app.css -> contains sunlit specific style
+> app.css -> contains sunlit specific style --> **That's the only file to edit**
 
- hyper.css -> contains hyper theme code
+> hyper.css -> contains hyper theme code
 
 > icons.css
 
@@ -12,9 +12,14 @@ css
 fonts
 
 js
-> app.js -> contains sunlit specific js
+> app.js -> contains sunlit specific js --> **That's the only file to edit**
+
 > bootstrap.js -> unused
+
 > hyper.js -> contains hyper js code
+
 > vendor.js -> concatenated script of big plugins such as jquery, moment,... 
+
 > pages -> contains page specific script
+
 > vendor -> contains code files of smaller plugin such as datatables, quill,...
