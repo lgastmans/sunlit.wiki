@@ -1,4 +1,4 @@
-Assets have been moved from public/ to resources/ and uses webpack for compiling.
+Assets have been moved from public/ to **resources/** and uses webpack for compiling.
 
 css
 > app.css -> contains sunlit specific style --> **That's the only file to edit**
@@ -29,4 +29,8 @@ When making changes to the css or js, you'll need to run
 `npm run dev` as a one time thing
 
 If you're working on files and need them to be compiled every time you save you'll need to run
-`mix watch`
+`npm run watch`
+
+
+# **Do not edit files in public/ they'll get overwritten and you'll lose all your changes.**
+
