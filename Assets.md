@@ -3,7 +3,7 @@ Assets have been moved from public/ to resources/ and uses webpack for compiling
 css
 > app.css -> contains sunlit specific style
 
-> hyper.css -> contains hyper theme code
+ hyper.css -> contains hyper theme code
 
 > icons.css
 
