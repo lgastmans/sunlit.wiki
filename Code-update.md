@@ -12,3 +12,9 @@ While the code is hosted on my server the update process is the following:
 10. `php artisan migrate --force`
 11. `php artisan db:seed --class=RolesAndPermissionsSeeder`
 12. `php artisan db:seed --class=SettingsSeeder`
+
+
+
+*2 there's a auth issue with the command git pull that needs to be worked out, also right now we're pulling the dev branch.
+*11 we need to find a better way to set the permissions in the future so we don't have to empty the table and re-assign all the permissions and roles
+*12 same as the permissions, we need to find a way to update the settings without overwriting the existing ones.
