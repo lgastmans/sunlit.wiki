@@ -1,3 +1,7 @@
+
+# **Do not edit files in public/ they'll get overwritten and you'll lose all your changes.**
+
+
 Assets have been moved from public/ to **resources/** and uses webpack for compiling.
 
 css
