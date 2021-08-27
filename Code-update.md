@@ -21,4 +21,4 @@ _We need to find a better way to set the permissions in the future so we don't h
 _Same as the permissions, we need to find a way to update the settings without overwriting the existing ones._
 
 
-
+### Ultimately, we'll use the envoy script who does everything for us :)
