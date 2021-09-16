@@ -1,4 +1,4 @@
-## Date format:
+## Date format
 ```php
     use Carbon\Carbon;
 
@@ -23,26 +23,26 @@
 
 ## Currency Symbol
 
-In a blade template use:
+### In a blade template:
 ```blade
 {{ __('app.currency_symbol_inr')}}
 ```
 
-In a controller use:
+### In a controller:
 ```php
 trans('app.currency_symbol_inr')
 ```
 
-## Permissions check:
+## Permissions check
 
-In a blade template:
+### In a blade template:
 ```blade
 @can('PERMISSION NAME')
     do what needs to be done
 @endcan
 ````
 
-In a controller:
+### In a controller:
 ```php
 $user = Auth::user();
 if ($user->can('PERMISSION NAME')){
