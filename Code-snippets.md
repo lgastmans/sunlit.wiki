@@ -24,11 +24,29 @@
 ## Currency Symbol
 
 In a blade template use:
-```php
+```blade
 {{ __('app.currency_symbol_inr')}}
 ```
 
 In a controller use:
 ```php
 trans('app.currency_symbol_inr')
+```
+
+## Permissions check:
+
+In a blade template:
+```blade
+@can('PERMISSION NAME')
+    do what needs to be done
+@endcan
+````
+
+In a controller:
+```php
+$user = Auth::user();
+if ($user->can('PERMISSION NAME')){
+   // Do what needs to be done
+}
+return abort(403, trans('error.unauthorized'));
 ```
